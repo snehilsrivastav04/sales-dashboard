@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #f8f9fa;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .login-container {
+            max-width: 420px;
+            width: 100%;
+        }
+
+        .header {
+            margin-bottom: 48px;
+        }
+
+        .logo {
+            color: #1a3a52;
+            font-size: 24px;
+            font-weight: 400;
+            margin-bottom: 8px;
+            letter-spacing: -0.3px;
+        }
+
+        .subtitle {
+            color: #6b7280;
+            font-size: 15px;
+            font-weight: 400;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 40px;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            color: #111827;
+            font-size: 28px;
+            font-weight: 400;
+            margin-bottom: 12px;
+            letter-spacing: -0.4px;
+        }
+
+        .description {
+            color: #6b7280;
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 32px;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 14px;
+            background: #1a3a52;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.15s;
+        }
+
+        .login-btn:hover {
+            background: #0d1b2a;
+        }
+
+        .info-grid {
+            display: grid;
+            gap: 16px;
+        }
+
+        .info-item {
+            display: flex;
+            gap: 16px;
+            padding: 20px;
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 6px;
+            transition: border-color 0.15s;
+        }
+
+        .info-item:hover {
+            border-color: #d1d5db;
+        }
+
+        .info-icon {
+            color: #1a3a52;
+            font-size: 20px;
+            line-height: 1;
+        }
+
+        .info-content {
+            flex: 1;
+        }
+
+        .info-title {
+            color: #111827;
+            font-size: 15px;
+            font-weight: 500;
+            margin-bottom: 4px;
+        }
+
+        .info-text {
+            color: #6b7280;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 32px;
+            color: #9ca3af;
+            font-size: 13px;
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                padding: 32px 24px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="header">
+            <div class="logo">Sales Dashboard</div>
+            <div class="subtitle">Performance & Analytics</div>
+        </div>
+
+        <div class="card">
+            <h1>Sign in</h1>
+            <p class="description">Access your sales data, track performance metrics, and view detailed analytics.</p>
+            <button class="login-btn" onclick="handleLogin()">Continue to Dashboard</button>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-item">
+                <div class="info-icon">→</div>
+                <div class="info-content">
+                    <div class="info-title">Live Data</div>
+                    <div class="info-text">Real-time updates on sales and revenue</div>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">→</div>
+                <div class="info-content">
+                    <div class="info-title">Team Metrics</div>
+                    <div class="info-text">Track individual and team performance</div>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">→</div>
+                <div class="info-content">
+                    <div class="info-title">Reports</div>
+                    <div class="info-text">Generate custom reports and insights</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            Secure access · Data encryption enabled
+        </div>
+    </div>
+
+    <script>
+        function handleLogin() {
+            window.location.href = 'login.php';
+        }
+    </script>
+</body>
+</html>

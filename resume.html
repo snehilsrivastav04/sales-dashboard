@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atul Bhagat - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .resume-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+            font-size: 0.95em;
+        }
+        
+        .contact-info div {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 35px;
+        }
+        
+        .section-title {
+            font-size: 1.4em;
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .objective {
+            font-style: italic;
+            color: #555;
+            line-height: 1.8;
+            text-align: justify;
+        }
+        
+        .experience-item, .education-item, .project-item {
+            margin-bottom: 25px;
+        }
+        
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+        
+        .job-title {
+            font-weight: 600;
+            color: #2c3e50;
+            font-size: 1.1em;
+        }
+        
+        .company {
+            color: #3498db;
+            font-weight: 500;
+        }
+        
+        .date {
+            color: #777;
+            font-size: 0.9em;
+            font-style: italic;
+        }
+        
+        .responsibilities {
+            list-style: none;
+            margin-top: 10px;
+        }
+        
+        .responsibilities li {
+            padding-left: 20px;
+            position: relative;
+            margin-bottom: 8px;
+            color: #555;
+        }
+        
+        .responsibilities li:before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: #3498db;
+            font-weight: bold;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .skill-category {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .skill-category h3 {
+            color: #2c3e50;
+            font-size: 1em;
+            margin-bottom: 10px;
+        }
+        
+        .skill-category p {
+            color: #666;
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+        
+        .education-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+        }
+        
+        .degree {
+            font-weight: 600;
+            color: #2c3e50;
+            font-size: 1.1em;
+        }
+        
+        .institution {
+            color: #3498db;
+            margin-top: 3px;
+        }
+        
+        .percentage {
+            color: #555;
+            font-style: italic;
+        }
+        
+        .conference-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+            margin-bottom: 10px;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .resume-container {
+                box-shadow: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .experience-header, .education-header {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <div class="header">
+            <h1>ATUL BHAGAT</h1>
+            <div class="contact-info">
+                <div>📍 Old Haibatpur, Greater Noida</div>
+                <div>📱 6204260054</div>
+                <div>✉️ atulkush108@gmail.com</div>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">Professional Objective</h2>
+                <p class="objective">
+                    To contribute to the healthcare industry by combining my expertise in pharmacy with strong marketing skills to support sales objectives and build long-term relationships with clients.
+                </p>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Education</h2>
+                
+                <div class="education-item">
+                    <div class="education-header">
+                        <div>
+                            <div class="degree">Bachelor of Pharmacy</div>
+                            <div class="institution">ABESIT College of Pharmacy, Ghaziabad</div>
+                        </div>
+                        <div class="date">2021 - 2025</div>
+                    </div>
+                </div>
+                
+                <div class="education-item">
+                    <div class="education-header">
+                        <div>
+                            <div class="degree">Intermediate</div>
+                            <div class="institution">City Public School, Noida</div>
+                            <div class="percentage">Aggregate: 76%</div>
+                        </div>
+                        <div class="date">July 2021</div>
+                    </div>
+                </div>
+                
+                <div class="education-item">
+                    <div class="education-header">
+                        <div>
+                            <div class="degree">High School</div>
+                            <div class="institution">Emmanuel Mission High School, Siwan</div>
+                            <div class="percentage">Aggregate: 60%</div>
+                        </div>
+                        <div class="date">May 2019</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Professional Experience</h2>
+                
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <div>
+                            <div class="job-title">Junior Intern - Hospital Training</div>
+                            <div class="company">Community Health Centre, Badalpur, G.B.Nagar</div>
+                        </div>
+                        <div class="date">July 2024 - August 2024</div>
+                    </div>
+                    <ul class="responsibilities">
+                        <li>Assisted senior pharmacists in patient consultation and comprehensive care delivery</li>
+                        <li>Monitored patient reactions and reviewed prescriptions for accuracy and safety</li>
+                        <li>Collaborated with pathology technicians in diagnostic testing procedures</li>
+                        <li>Performed clinical activities including blood pressure monitoring, pulse measurement, and wound dressing</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <div>
+                            <div class="job-title">Junior Intern - Industrial Training</div>
+                            <div class="company">S.G.S. Pharmaceutical Pvt. Ltd., Ghaziabad</div>
+                        </div>
+                        <div class="date">February 2024 - March 2024</div>
+                    </div>
+                    <ul class="responsibilities">
+                        <li>Assisted in production processes for tablet manufacturing and quality control</li>
+                        <li>Supported syrup formulation and production operations</li>
+                        <li>Participated in ophthalmic preparation procedures following GMP standards</li>
+                        <li>Maintained quality control standards throughout all production processes</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Academic Project</h2>
+                
+                <div class="project-item">
+                    <div class="experience-header">
+                        <div>
+                            <div class="job-title">Study on Nanoparticles Containing Anti-Cancer Drugs</div>
+                        </div>
+                        <div class="date">August 2024 - Present</div>
+                    </div>
+                    <ul class="responsibilities">
+                        <li>Investigating metal oxide nanoparticles and their therapeutic applications in cancer treatment</li>
+                        <li>Researching gold nanoparticles for targeted drug delivery systems</li>
+                        <li>Analyzing magnetic nanoparticles for enhanced cancer treatment efficacy</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Skills</h2>
+                
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Pharmaceutical Knowledge</h3>
+                        <p>Comprehensive understanding of drug properties, interactions, therapeutic applications, side effects, and contraindications</p>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Laboratory Techniques</h3>
+                        <p>Proficient in chromatography, HPLC, titration, dissolution apparatus, and drug formulation analysis</p>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Patient Counseling</h3>
+                        <p>Effective communication in educating patients on medication usage and safety protocols</p>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Technical Skills</h3>
+                        <p>Ex Pharm Software, MS Office Suite (Word, Excel, PowerPoint)</p>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Communication</h3>
+                        <p>Strong written and verbal communication abilities for clear patient interaction</p>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Team Collaboration</h3>
+                        <p>Proven ability to work effectively within multidisciplinary healthcare teams</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Conferences & Certifications</h2>
+                
+                <div class="conference-item">
+                    Attended International Conference on Artificial Intelligence in Business, Management & Pharmaceutical Technology, Sunder Deep Group of Institution, Ghaziabad (February 2023)
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Extracurricular Activities</h2>
+                
+                <div class="conference-item">
+                    Participated in Blood Donation Camp organized by Rotary Noida Blood Centre at ABESIT Group of Institution (December 6, 2023)
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html
